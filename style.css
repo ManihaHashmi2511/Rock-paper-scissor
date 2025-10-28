@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1{
+    font-size: 48px;
+   background-color:  rgb(1, 1, 51);
+    text-align: center;
+    color: #dee8f1;
+    height: 80px;
+    line-height: 80px;
+}
+.choice{
+    height: 170px;
+    width: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+    margin-top: 80px;
+}
+.choices:hover{
+    cursor: pointer;
+}
+img:hover{
+    border: 5px solid black;
+}
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    gap: 250px;
+    margin-top: 50px;
+}
+#your-score, #comp-score{
+    font-size: 48px;
+}
+.msg-container{
+    margin-top: 80px;
+}
+#msg{
+    font-size: 32px;
+    background-color:  rgb(1, 1, 51);
+    padding: 15px;
+    display: inline;
+    border-radius: 16px;
+    color: white;
+    cursor: pointer;
+}
